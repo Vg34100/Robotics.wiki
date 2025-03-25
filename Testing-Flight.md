@@ -27,18 +27,13 @@ Low battery conditions are triggered when the battery voltage falls low enough b
 
 C-UASC Scripts explanations
 Directory Structure:
-
+```
 └── ./
     ├── cam_test.py: (Testing of camera functionality, testing connection, runs object detection during flight) 
-
     ├── check_vehicle_connection.py (tests mavconnect connection to ensure jetson - flight controller connection)
-
     ├── config_new.yaml
-
     ├── config_relative.yaml
-
     ├── test_object_detection_relative.py (testing of camera functionality, testing connection, runs object detection during flight, including waypoint navigation) [waypoints taken relatively]
-
     ├── test_object_detection.py (same as above i believe but waypoints taken absolutely)
-
     └── test_takeoff.py (tests take off, fling upwards to 'takeoff' then returning) 
+```
